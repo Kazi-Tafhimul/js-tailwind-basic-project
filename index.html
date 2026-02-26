@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-gray-800 text-white">
+    <nav class="bg-gray-900 p-4 mb-6">
+        <div class="container max-w-6xl mx-auto flex flex-col sm:flex-row gap-8 items-center">
+            <div class="relative w-full">
+                <i class="fa-solid fa-magnifying-glass-minus absolute left-3 top-1/2 -translate-y-1/2  "></i>
+                <input type="text" id="search" class="bg-gray-700 rounded-full p-2 pl-10 focus:w-full" placeholder="search products.....">
+
+            </div>
+            <div class="relative text-center">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <small id="cart-count" class="bg-red-500 rounded-full text-xs text-white absolute -top-2 -right-2 w-4 h-4">0</small>
+            </div>
+
+        </div>
+    </nav>
+    <main class="flex flex-col md:flex-row mx-auto container max-w-6xl">
+        <div class="space-y-4 p-2 w-full max-w-[10rem]">
+            <h2 class="text-2xl">Filters</h2>
+            <h3 class="text-xl ">Category</h3>
+            <div id="filters-container" class="text-xl space-y-2">
+                <div>
+                    <input type="checkbox" class="check" id="cameras">
+                    <label for="cameras">Cameras</label>
+                </div>
+                <div>
+                    <input type="checkbox" class="check" id="smartphones">
+                    <label for="smartphones">Smartphones</label>
+                </div>
+                <div>
+                    <input type="checkbox" class="check" id="games">
+                    <label for="games">Games</label>
+                </div>
+                <div>
+                    <input type="checkbox" class="check" id="televisions">
+                    <label for="televisions">Televisions</label>
+                </div>
+            </div>
+        </div>
+        <div id="products-wrapper" class="w-full max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 gap-6 place-content-center p-4">
+            <!-- <div class="item space-y-2">
+                <div class="bg-gray-100 flex justify-center relative overflow-hidden group cursor-pointer border rounded-xl">
+                    <img src="/images/playstation_5.png" alt="" class="w-full h-full object-cover">
+                    <button class="status bg-black text-white absolute bottom-0 left-0 right-0 text-center py-2 translate-y-full transition group-hover:translate-y-0">Add to cart</button>
+                </div>
+                <p class="text-xl">Playstation 5</p>
+                <strong>$3999</strong>
+            </div> -->
+            
+           
+          
+            
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+
+    
+</body>
+</html>
